@@ -1,0 +1,12 @@
+# TimesFM Python dependencies
+# Installing timesfm 2.0 from GitHub to get cleaner dependencies
+
+# Install timesfm 2.0 from source (not yet on PyPI)
+git+https://github.com/google-research/timesfm.git
+
+# Core dependencies for torch backend
+torch>=2.0.0
+numpy>=1.26.4
+transformers>=4.30.0
+huggingface_hub[cli]>=0.23.0
+safetensors>=0.5.3
