@@ -3,12 +3,12 @@ require_relative 'lib/timesfm/version'
 Gem::Specification.new do |spec|
   spec.name = 'timesfm-rb'
   spec.version = TimesFM::VERSION
-  spec.authors = ['Your Name']
-  spec.email = ['your.email@example.com']
+  spec.authors = ['FeedMob']
+  spec.email = ['engineering@feedmob.com']
 
   spec.summary = 'Time series forecasting for Ruby using TimesFM'
   spec.description = "A Ruby wrapper for Google's TimesFM (Time Series Foundation Model) for time series forecasting"
-  spec.homepage = 'https://github.com/yourusername/timesfm-rb'
+  spec.homepage = 'https://github.com/feed-mob/timesfm-rb'
   spec.license = 'MIT'
   spec.required_ruby_version = '>= 2.7.0'
 
