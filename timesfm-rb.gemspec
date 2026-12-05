@@ -30,7 +30,7 @@ Gem::Specification.new do |spec|
   spec.files += Dir['exe/timesfm-python/**/*']
 
   # Dependencies
-  spec.add_dependency 'json', '~> 2.0'
+  spec.add_dependency 'json', '>= 2', '< 4'
 
   # Development dependencies
   spec.add_development_dependency 'minitest', '~> 5.0'
